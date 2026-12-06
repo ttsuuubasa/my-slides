@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfaf6">
+  <title>自己紹介スライド</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="deck" aria-label="自己紹介スライド">
+    <section class="slide cover active" aria-hidden="false">
+      <p class="eyebrow">A little about me</p>
+      <h1>Hello,<br><span>Tsubasa Watanabe</span></h1>
+      <p class="lead">好きなこと、考えていること。<br>今日は、私のことを少しだけ紹介します。</p>
+      <div class="cover-mark" aria-hidden="true"></div>
+      <span class="hint" aria-hidden="true">クリックして次へ ↓</span>
+    </section>
+
+    <section class="slide" aria-hidden="true">
+      <p class="eyebrow">01 / The basics</p>
+      <h2>まずは、<br>わたしのこと。</h2>
+      <div class="profile-line"><div class="avatar" aria-hidden="true">TW</div><p class="profile-copy"><strong>Tsubasa Watanabe</strong>所属・仕事・肩書きなど<br>ひとことで伝えるプロフィール</p></div>
+    </section>
+
+    <section class="slide" aria-hidden="true">
+      <p class="eyebrow">02 / Things I like</p>
+      <h2>好きなものから、<br>自分らしさが見える。</h2>
+      <div class="cards">
+        <article class="card"><b>01</b><strong>好きなこと</strong><p>趣味や、つい時間を忘れること。</p></article>
+        <article class="card"><b>02</b><strong>好きな場所</strong><p>落ち着く場所や、行ってみたい所。</p></article>
+        <article class="card"><b>03</b><strong>最近の関心</strong><p>今、夢中になっていること。</p></article>
+      </div>
+    </section>
+
+    <section class="slide" aria-hidden="true">
+      <p class="eyebrow">03 / One last thing</p>
+      <p class="quote">これから、<br><em>よろしくお願いします。</em></p>
+      <p class="signoff">一緒にできることを、楽しみにしています。</p>
+      <span class="closing-note">連絡先やSNSをここに</span>
+    </section>
+
+    <footer class="chrome">
+      <div class="progress-track" aria-hidden="true"><div class="progress" id="progress"></div></div>
+      <div class="toolbar">
+        <span class="deck-name">ABOUT ME　/　自己紹介</span>
+        <div class="controls" aria-label="スライド操作">
+          <button class="nav-button" id="prev" type="button" aria-label="前のスライド" title="前へ (←)">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m14.5 5-7 7 7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <span class="counter" aria-live="polite"><strong id="current">01</strong> / <span id="total">04</span></span>
+          <button class="nav-button" id="next" type="button" aria-label="次のスライド" title="次へ (→ / Space)">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9.5 5 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
